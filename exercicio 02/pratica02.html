@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de exercício 02</title>
+      <link rel="stylesheet" href="pratica02.css">
+</head>
+<body>
+    <header>
+        <h1>Verificador de Idade</h1>
+    </header>
+    
+    <section>
+        <div>
+            <p>Ano de Nascimento: 
+                <input type="number" name="txtano" id="txtano">
+
+            </p>
+            <p>Sexo:
+                <input type="radio" name="radsex" id="masc">
+                <label for="masc">Masculino</label>
+                <input type="radio" name="radsex" id="fem">
+                <label for="fem">Feminino</label>
+            </p>
+            <p>
+                <input type="button" value="Verificar" onclick="verificar()">
+            </p>
+        </div>
+
+
+        <div id="res">
+            <p>Preencha os dados acima</p>
+        </div>
+        <div id="img">
+            <src="image/homem_crianca.jpg" alt="criança">
+
+        </div>
+    </section>
+    <footer class="rodape">
+        <p>&copy; CursoEmVideo</p>
+    </footer>
+    <script src="pratica02.js"></script>
+</body>
+</html>
